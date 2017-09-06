@@ -1,5 +1,5 @@
 # [Cloto](Cloto)
-##[Dado](Dado)
+## [Dado](Dado)
 ## [Query](Query)
 # Laquessis
 # Atropos
