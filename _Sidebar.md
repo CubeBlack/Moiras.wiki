@@ -1,4 +1,4 @@
-1. Cloto
-*[github](query)Query
++ [Cloto]
+   *[Query]
 1. Laquessis
 1. Atropos
