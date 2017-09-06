@@ -1,4 +1,4 @@
 1. [Cloto](Cloto)
-   +[Query](Query)
+* [Query](Query)
 1. Laquessis
 1. Atropos
